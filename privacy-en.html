@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="ABR Liftlog privacy policy: what data the app stores and how it uses Google Drive.">
+  <title>Privacy · ABR Liftlog</title>
+  <link rel="canonical" href="https://liftlog.abdell.dev/privacy-en.html">
+  <link rel="alternate" hreflang="es" href="https://liftlog.abdell.dev/privacy.html">
+  <link rel="alternate" hreflang="en" href="https://liftlog.abdell.dev/privacy-en.html">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <style>
+    @font-face { font-family: Barlow; font-weight: 400; font-display: swap; src: url('fonts/barlow-regular.woff2') format('woff2'); }
+    @font-face { font-family: Barlow; font-weight: 600 800; font-display: swap; src: url('fonts/barlow-semibold.woff2') format('woff2'); }
+    @font-face { font-family: 'Barlow Condensed'; font-weight: 700; font-display: swap; src: url('fonts/barlow-condensed-bold.woff2') format('woff2'); }
+    :root {
+      color-scheme: light dark;
+      --surface: #f4f3ed; --card: #ffffff; --ink: #1c2a23; --muted: #566357;
+      --line: #d6d9ce; --link: #31523d; --focus: #426437; --panel: #212b23; --panel-ink: #f5f6ec; --accent: #d2f56c;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --surface: #131a16; --card: #1c2620; --ink: #f2f3e9; --muted: #b8c5b5; --line: #3b493f; --link: #c6dfa7; --focus: #d2f56c; }
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; overflow-x: clip; }
+    body { background: var(--surface); color: var(--ink); font: 400 1.0625rem/1.6 Barlow, system-ui, sans-serif; }
+    header { background: var(--panel); color: var(--panel-ink); padding: 16px; }
+    header a { display: inline-flex; align-items: center; gap: 10px; color: inherit; text-decoration: none; font: 700 1.25rem/1 'Barlow Condensed', Barlow, sans-serif; letter-spacing: .02em; text-transform: uppercase; }
+    header img { width: 32px; height: 32px; }
+    main { max-width: 44rem; margin-inline: auto; padding: 24px 16px 48px; }
+    h1, h2 { font-family: 'Barlow Condensed', Barlow, sans-serif; font-weight: 700; line-height: 1.1; }
+    h1 { font-size: 2.5rem; margin: 0 0 4px; }
+    h2 { font-size: 1.5rem; margin: 32px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+    .updated { color: var(--muted); margin: 0 0 24px; }
+    a { color: var(--link); text-underline-offset: 3px; }
+    a:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+    header a:focus-visible { outline-color: var(--accent); }
+    code { overflow-wrap: anywhere; font-size: .9em; background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 1px 5px; }
+    ul { padding-left: 1.25rem; }
+    li + li { margin-top: 8px; }
+    footer { max-width: 44rem; margin-inline: auto; padding: 0 16px 40px; }
+    .back { display: inline-block; min-height: 44px; padding: 10px 18px; border-radius: 999px; background: var(--accent); color: #202a18; font-weight: 600; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header><a href="./"><img src="brand.svg" alt="" width="32" height="32">ABR Liftlog</a></header>
+  <main>
+    <h1>Privacy policy</h1>
+    <p class="updated">Last updated: 20 November 2026 · <a href="privacy.html" hreflang="es" lang="es">Español</a></p>
+    <p>ABR Liftlog is a web app for logging gym workouts. It runs in your browser and has no user accounts and no server of its own.</p>
+    <p>Data controller: <a href="https://abdell.dev">abdell.dev</a>. Contact: <a href="mailto:contacto@abdell.dev">contacto@abdell.dev</a>.</p>
+
+    <h2>What data the app stores</h2>
+    <p>The sessions, sets, cardio, routines, machine notes and photos you log are saved in your browser’s local storage (IndexedDB), on your device. That data is not sent to any ABR Liftlog server. The app does not use analytics, tracking cookies or advertising.</p>
+    <p>The website is served from GitHub Pages. Like any web server, GitHub receives the technical data of each visit, such as the IP address and the browser, under its own privacy policy. If you connect Google Drive, the Google sign-in script is downloaded from Google’s servers, which receive the same technical data.</p>
+
+    <h2>Google Drive (optional)</h2>
+    <p>Only if you press “Authorise Google Drive”, the app asks you, through Google, for permission to use your Drive with these two permissions:</p>
+    <ul>
+      <li><code>https://www.googleapis.com/auth/drive.file</code>: create and read the “ABR Liftlog” folder in your My Drive, with the backups, the routines and the files for syncing between devices that the app itself creates: the data files <code>abr-liftlog-data-v2-*</code> (one per device) and the images <code>abr-liftlog-image-*</code> of your routines and notes. With this permission the app cannot see the other files in your Drive.</li>
+      <li><code>https://www.googleapis.com/auth/drive.appdata</code>: read the old backups that earlier versions of the app saved in its private Drive space, so that you can restore them.</li>
+    </ul>
+    <p>Those files contain the same training data you save in the app. The permission granted by Google is kept only in the open tab of your browser, and the app sends it only to Google Drive services. The app does not access your name, email, contacts or any other data from your Google account.</p>
+
+    <h2>Use of Google data</h2>
+    <p>The data obtained from Google Drive is used only to give you the backups, restore and sync that you see in the app. It is not sold, it is not shared with third parties, it is not used for advertising and it is not used to train artificial intelligence models.</p>
+    <p>ABR Liftlog’s use and transfer of information received from Google APIs complies with the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+    <h2>Control and deletion</h2>
+    <ul>
+      <li>In Backups you can press “Disconnect Drive” so that the app forgets the permission in this tab and stops reconnecting by itself. Other open tabs keep the permission until it expires, after one hour at most.</li>
+      <li>You can withdraw access at any time from the <a href="https://myaccount.google.com/permissions">permissions page of your Google account</a>.</li>
+      <li>In Backups, “Start from scratch here” deletes your workouts, routines, photos and the Drive connection saved in this browser. Only interface preferences are kept.</li>
+      <li>The Drive files are yours: you can delete the “ABR Liftlog” folder from Google Drive whenever you want.</li>
+    </ul>
+
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes, it will be published here with a new update date. If you have any questions, write to <a href="mailto:contacto@abdell.dev">contacto@abdell.dev</a>.</p>
+  </main>
+  <footer><a class="back" href="./">Back to Liftlog</a></footer>
+</body>
+</html>
